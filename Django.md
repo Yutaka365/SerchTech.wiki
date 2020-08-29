@@ -16,3 +16,6 @@ py -m django-admin startproject プロジェクト名
 
 cd プロジェクト名
 py manage.py runserver
+
+** 確認
+-http://localhost:8000/
